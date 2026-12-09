@@ -1,0 +1,21 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mark {
+  border-radius: 9px;
+  box-shadow: 0 2px 8px rgba(181, 18, 11, 0.28);
+}
+
+.wordmark {
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.uz {
+  color: var(--brand);
+}

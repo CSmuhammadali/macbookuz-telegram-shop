@@ -1,0 +1,101 @@
+.selector {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-5);
+}
+
+.dimension {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.legend {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.current {
+  font-weight: 500;
+  color: var(--text-2);
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.option {
+  position: relative;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--border-strong);
+  font-size: 14.5px;
+  font-weight: 600;
+  transition:
+    box-shadow var(--t-fast) var(--ease),
+    background-color var(--t-fast) var(--ease),
+    color var(--t-fast) var(--ease),
+    transform var(--t-fast) var(--ease);
+}
+
+.option:active {
+  transform: scale(0.97);
+}
+
+.option.selected {
+  background: var(--brand-tint);
+  color: var(--brand);
+  box-shadow: inset 0 0 0 2px var(--brand);
+}
+
+.option.out_of_stock {
+  color: var(--text-3);
+  background: repeating-linear-gradient(-45deg, transparent 0 6px, var(--surface-2) 6px 7px), var(--surface);
+}
+
+.option.switch {
+  color: var(--text-2);
+  box-shadow: inset 0 0 0 1px var(--border);
+  border-style: dashed;
+}
+
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.swatch {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px var(--border-strong);
+  transition: box-shadow var(--t-fast) var(--ease);
+}
+
+.swatch span {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12), inset 0 -6px 10px rgba(0, 0, 0, 0.08);
+}
+
+.swatch.selected {
+  box-shadow: inset 0 0 0 2px var(--brand);
+}
+
+.swatch.out_of_stock span,
+.swatch.switch span {
+  opacity: 0.45;
+}

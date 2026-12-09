@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.git
+**/node_modules
+**/dist
+**/.venv
+**/__pycache__
+**/.pytest_cache
+backend/media
+backend/staticfiles
+backups
+infrastructure/certbot
+docs

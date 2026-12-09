@@ -1,0 +1,9 @@
+Django==5.2.*
+djangorestframework==3.16.*
+django-filter==25.*
+django-cors-headers==4.*
+psycopg[binary]==3.2.*
+Pillow==11.*
+gunicorn==23.*
+redis==5.*
+httpx==0.28.*

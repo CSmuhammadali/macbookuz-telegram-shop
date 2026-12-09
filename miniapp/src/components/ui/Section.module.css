@@ -1,0 +1,79 @@
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--s-3);
+  padding: 0 var(--page-x);
+  margin-bottom: var(--s-4);
+}
+
+.title {
+  font-size: var(--fs-h2);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin-top: 3px;
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
+
+.link {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 2px;
+  height: 32px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--brand);
+}
+
+.card {
+  background: var(--surface);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-1), inset 0 0 0 1px var(--border);
+}
+
+.padded {
+  padding: var(--s-4);
+}
+
+.row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding: 7px 0;
+  font-size: 14px;
+}
+
+.rowLabel {
+  color: var(--text-2);
+}
+
+.rowValue {
+  font-weight: 600;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.strong {
+  padding-top: var(--s-3);
+  margin-top: var(--s-1);
+  border-top: 1px solid var(--border);
+  font-size: 16px;
+}
+
+.strong .rowLabel {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.strong .rowValue {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}

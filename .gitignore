@@ -1,0 +1,29 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+backend/staticfiles/
+backend/media/
+
+# node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# ops
+backups/
+infrastructure/certbot/
+
+# editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# local tooling
+.claude/

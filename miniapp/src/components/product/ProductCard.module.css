@@ -1,0 +1,104 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-1), inset 0 0 0 1px var(--border);
+  overflow: hidden;
+  transition:
+    transform var(--t-med) var(--ease),
+    box-shadow var(--t-med) var(--ease);
+  animation: rise-in var(--t-slow) var(--ease) both;
+}
+
+.card:active {
+  transform: scale(0.98);
+}
+
+@media (hover: hover) {
+  .card:hover {
+    box-shadow: var(--shadow-2), inset 0 0 0 1px var(--border);
+    transform: translateY(-2px);
+  }
+}
+
+.rail {
+  flex: none;
+  width: 172px;
+  scroll-snap-align: start;
+}
+
+.media {
+  position: relative;
+  margin: 6px 6px 0;
+  border-radius: calc(var(--r-lg) - 4px);
+  overflow: hidden;
+}
+
+.image {
+  aspect-ratio: 1;
+  width: 100%;
+}
+
+.image img {
+  padding: 10%;
+  transition:
+    opacity var(--t-slow) var(--ease),
+    transform var(--t-slow) var(--ease);
+}
+
+@media (hover: hover) {
+  .card:hover .image img {
+    transform: scale(1.04);
+  }
+}
+
+.out .image img {
+  opacity: 0.55;
+  filter: grayscale(0.4);
+}
+
+.badges {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px 12px;
+}
+
+.name {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  font-size: 14.5px;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.012em;
+}
+
+.config {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12.5px;
+  color: var(--text-2);
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 8px;
+}

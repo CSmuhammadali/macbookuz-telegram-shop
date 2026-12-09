@@ -1,0 +1,110 @@
+/* MACBOOKUZ design tokens. Mostly white/neutral; red is reserved for intent. */
+:root {
+  /* Brand */
+  --brand: #b5120b;
+  --brand-deep: #8f100a;
+  --brand-accent: #d92520;
+  --brand-tint: #fbeeed;
+  --on-brand: #ffffff;
+
+  /* Neutrals */
+  --bg: #f7f6f4;
+  --surface: #ffffff;
+  --surface-2: #f3f2ef;
+  --surface-3: #ecebe7;
+  --media-bg: #f2f1ee;
+  --text: #171717;
+  --text-2: #737373;
+  --text-3: #a3a3a3;
+  --border: #eae8e5;
+  --border-strong: #dcd9d4;
+  --overlay: rgba(17, 17, 17, 0.42);
+
+  /* Status */
+  --success: #1e7a4c;
+  --success-tint: #e8f4ee;
+  --warning: #a35f00;
+  --warning-tint: #fbf1e1;
+  --info: #2457a6;
+  --info-tint: #e9f0fb;
+  --danger: var(--brand-accent);
+  --danger-tint: #fdeceb;
+
+  /* Typography */
+  --font: "Inter Variable", "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  --fs-display: 32px;
+  --fs-h1: 26px;
+  --fs-h2: 21px;
+  --fs-h3: 17px;
+  --fs-body: 15px;
+  --fs-sm: 13px;
+  --fs-xs: 11px;
+
+  /* Spacing (4px grid) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --page-x: 16px;
+
+  /* Shape */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 18px;
+  --r-xl: 24px;
+  --r-pill: 999px;
+
+  /* Elevation — soft and realistic */
+  --shadow-1: 0 1px 2px rgba(23, 23, 23, 0.04), 0 1px 1px rgba(23, 23, 23, 0.02);
+  --shadow-2: 0 2px 6px rgba(23, 23, 23, 0.04), 0 8px 24px rgba(23, 23, 23, 0.06);
+  --shadow-3: 0 8px 24px rgba(23, 23, 23, 0.08), 0 24px 56px rgba(23, 23, 23, 0.12);
+  --shadow-brand: 0 6px 18px rgba(181, 18, 11, 0.28);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --t-fast: 140ms;
+  --t-med: 240ms;
+  --t-slow: 380ms;
+
+  /* Layout */
+  --tabbar-h: 64px;
+  --safe-top: max(env(safe-area-inset-top, 0px), calc(var(--tg-safe-area-inset-top, 0px) + var(--tg-content-safe-area-inset-top, 0px)));
+  --safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--tg-safe-area-inset-bottom, 0px));
+  --vh: var(--tg-viewport-stable-height, 100dvh);
+
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --brand-tint: rgba(217, 37, 32, 0.14);
+  --bg: #0f0f10;
+  --surface: #18181a;
+  --surface-2: #202023;
+  --surface-3: #2a2a2e;
+  --media-bg: #1f1f22;
+  --text: #f5f5f4;
+  --text-2: #a1a1a1;
+  --text-3: #6b6b6b;
+  --border: #2a2a2d;
+  --border-strong: #3a3a3e;
+  --overlay: rgba(0, 0, 0, 0.6);
+  --success: #4cc38a;
+  --success-tint: rgba(76, 195, 138, 0.12);
+  --warning: #f0b35a;
+  --warning-tint: rgba(240, 179, 90, 0.12);
+  --info: #7aa7f0;
+  --info-tint: rgba(122, 167, 240, 0.12);
+  --danger: #ff5a52;
+  --danger-tint: rgba(255, 90, 82, 0.12);
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-2: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-3: 0 24px 56px rgba(0, 0, 0, 0.5);
+  color-scheme: dark;
+}

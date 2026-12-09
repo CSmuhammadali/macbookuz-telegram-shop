@@ -1,0 +1,174 @@
+.page {
+  padding-top: var(--s-2);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--s-2) var(--page-x) var(--s-3);
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: calc(100% - 2 * var(--page-x));
+  height: 48px;
+  margin: 0 var(--page-x);
+  padding: 0 16px;
+  border-radius: var(--r-md);
+  background: var(--surface);
+  box-shadow: var(--shadow-1), inset 0 0 0 1px var(--border);
+  color: var(--text-3);
+  font-size: 15px;
+  text-align: left;
+  transition: transform var(--t-fast) var(--ease);
+}
+
+.search:active {
+  transform: scale(0.99);
+}
+
+.block {
+  margin-top: var(--s-8);
+}
+
+.block:first-of-type {
+  margin-top: var(--s-5);
+}
+
+.categories {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 2px var(--page-x) 4px;
+  scroll-snap-type: x mandatory;
+  scroll-padding-left: var(--page-x);
+}
+
+.category {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  width: 124px;
+  padding: 6px 6px 12px;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-1), inset 0 0 0 1px var(--border);
+  scroll-snap-align: start;
+  transition: transform var(--t-fast) var(--ease);
+}
+
+.category:active {
+  transform: scale(0.97);
+}
+
+.categoryImage {
+  aspect-ratio: 4 / 3;
+  width: 100%;
+  border-radius: calc(var(--r-lg) - 5px);
+}
+
+.categoryImage img {
+  padding: 8%;
+}
+
+.categoryName {
+  margin: 10px 6px 0;
+  font-size: 14px;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+
+.categoryCount {
+  margin: 2px 6px 0;
+  font-size: 12px;
+  color: var(--text-2);
+}
+
+.offers {
+  padding: var(--s-6) 0 var(--s-5);
+  background: linear-gradient(180deg, var(--brand-tint), transparent);
+}
+
+.steps {
+  display: grid;
+  gap: 10px;
+  padding: 0 var(--page-x);
+  list-style: none;
+  counter-reset: step;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+
+.stepIcon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--r-sm);
+  background: var(--brand-tint);
+  color: var(--brand);
+}
+
+.stepTitle {
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.stepText {
+  margin-top: 2px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--text-2);
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-3);
+  margin: var(--s-10) var(--page-x) 0;
+  padding: var(--s-6) 0 var(--s-2);
+  border-top: 1px solid var(--border);
+}
+
+.tagline {
+  font-size: 14px;
+  color: var(--text-2);
+}
+
+.footerLinks {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footerLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.footerLink svg {
+  color: var(--text-2);
+  flex: none;
+}
+
+.copy {
+  font-size: 12px;
+  color: var(--text-3);
+}

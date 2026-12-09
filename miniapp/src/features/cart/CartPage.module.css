@@ -1,0 +1,138 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 var(--page-x);
+}
+
+.item {
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  border-radius: var(--r-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-1), inset 0 0 0 1px var(--border);
+  animation: rise-in var(--t-slow) var(--ease) both;
+}
+
+.itemProblem {
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--danger) 50%, transparent);
+}
+
+.thumb {
+  flex: none;
+  width: 92px;
+  height: 92px;
+  border-radius: var(--r-md);
+  overflow: hidden;
+}
+
+.thumbImage {
+  width: 100%;
+  height: 100%;
+}
+
+.thumbImage img {
+  padding: 8%;
+}
+
+.info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.name {
+  flex: 1;
+  font-size: 14.5px;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+.remove {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin: -4px -4px 0 0;
+  border-radius: var(--r-sm);
+  color: var(--text-3);
+}
+
+.remove:active {
+  background: var(--surface-2);
+  color: var(--danger);
+}
+
+.variant {
+  margin-top: 3px;
+  font-size: 12.5px;
+  color: var(--text-2);
+  line-height: 1.35;
+}
+
+.problem {
+  margin-top: 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--danger);
+}
+
+.bottom {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.problemNote {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: var(--s-4) var(--page-x) 0;
+  padding: 12px 14px;
+  border-radius: var(--r-md);
+  background: var(--danger-tint);
+  color: var(--danger);
+  font-size: 13.5px;
+  font-weight: 550;
+}
+
+.summary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-4);
+  padding: var(--s-6) var(--page-x) 0;
+}
+
+.payment {
+  display: flex;
+  gap: 8px;
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text-2);
+}
+
+.payment svg {
+  flex: none;
+  margin-top: 1px;
+}
+
+.continue {
+  align-self: center;
+  padding: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--brand);
+}

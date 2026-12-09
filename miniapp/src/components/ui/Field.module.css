@@ -1,0 +1,62 @@
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--text-2);
+}
+
+.control {
+  width: 100%;
+  height: 50px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: var(--r-md);
+  background: var(--surface-2);
+  box-shadow: inset 0 0 0 1px transparent;
+  font-size: 16px; /* 16px prevents iOS zoom on focus */
+  transition:
+    box-shadow var(--t-fast) var(--ease),
+    background-color var(--t-fast) var(--ease);
+  appearance: none;
+}
+
+.control::placeholder {
+  color: var(--text-3);
+}
+
+.control:focus {
+  outline: none;
+  background: var(--surface);
+  box-shadow:
+    inset 0 0 0 1.5px var(--brand),
+    0 0 0 4px var(--brand-tint);
+}
+
+.textarea {
+  height: auto;
+  min-height: 96px;
+  padding: 13px 14px;
+  line-height: 1.45;
+  resize: none;
+}
+
+.invalid .control {
+  background: var(--danger-tint);
+  box-shadow: inset 0 0 0 1.5px var(--danger);
+}
+
+.error {
+  font-size: var(--fs-sm);
+  color: var(--danger);
+  font-weight: 550;
+}
+
+.hint {
+  font-size: var(--fs-sm);
+  color: var(--text-2);
+}
